@@ -45,3 +45,6 @@ Insight extraction
 ## 📌 Results
 
 The analysis reveals strong time-based patterns in Uber rides, with noticeable peaks during working hours and weekends. Business-related trips contribute significantly to ride frequency, indicating predictable demand trends.
+
+<img width="1811" height="979" alt="Screenshot 2026-06-13 191807" src="https://github.com/user-attachments/assets/c21bad3b-c53c-4aeb-bbef-d18439e4ddfd" />
+
